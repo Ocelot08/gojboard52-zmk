@@ -15,7 +15,7 @@ Hardware (PCBs, case, photos): https://github.com/Ocelot08/gojboard52-hardware
 | `app/module/drivers/sensor/at42qt2120/` | Driver for the Microchip AT42QT2120 touch slider (right half), with deferred start-up and self-recovery |
 | `app/module/dts/bindings/sensor/microchip,at42qt2120.yaml` | Devicetree binding for that driver |
 | `app/module/drivers/sensor/{CMakeLists.txt,Kconfig}` | One line each to register the driver |
-| `.github/workflows/build-gojib.yml` | CI that builds all firmware images |
+| `.github/workflows/build-gojib.yml` | CI workflow that builds all firmware images (GitHub Actions is turned off on this repo) |
 | `scripts/draw_keymap.py` | Draws every keymap layer as a PNG (`python scripts/draw_keymap.py`, needs Pillow) |
 | `scripts/watch_serial.ps1` | Serial console viewer for debug builds |
 
@@ -31,8 +31,8 @@ The keymap is `app/boards/shields/gojboard52/gojboard52.keymap` (4 layers). The 
 | `gojboard52_right.uf2` | Right half (touch bar) |
 | `settings_reset.uf2` | Either half, to clear pairing and settings |
 
-Get them from the **Actions** tab: open the latest "Build Gojiboard52" run and download the `gojboard52-firmware`
-artifact. Double-tap reset on the nice!nano and copy the file onto the drive that appears.
+Download them from the [latest release](https://github.com/Ocelot08/gojboard52-zmk/releases/latest). Double-tap reset on
+the nice!nano and copy the file onto the drive that appears.
 
 ## Building locally
 
